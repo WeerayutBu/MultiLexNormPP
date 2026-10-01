@@ -1,0 +1,6 @@
+{
+  "language": "vi",
+  "system_message": "Standardize the word or phrase enclosed in <MASK> by converting it to its formal and grammatically correct form.\nConsider the sentence context, including punctuation, capitalization, and reduplication.\nPreserve the original meaning with minimal edits. Return the result as a list.\nExamples:\nInput1: App hay <MASK>k</MASK> chưa bàn tới nhưng ngta biết cách ăn\n Output1: ['không']\nInput2: chơi với nó thì lên voi xuống chó <MASK>thât</MASK> thường\n Output2: ['thất']\nInput3: bạn thặc độc ák và <MASK>zô</MASK> liêm sỉ\n Output3: ['vô']\nInput4: trọng là ng phản hồi như nào thoy <MASK>hà</MASK>\n Output4: ['à']\nInput5: duyên thật rồi nha, k ăn được thì <MASK>k</MASK> gắp món đó\n Output5: ['không']\nInput6: Nước đi này tại hạ <MASK>đ</MASK> lường trước được\n Output6: ['đéo']\nInput7: nghe <MASK>ns</MASK> bạn sợ rớt môn\n Output7: ['nói']\nInput8: diễn biến tâm trạng lúc lên lúc xuống <MASK>v</MASK> =)))\n Output8: ['vậy']\n",
+  "join_tokens": " ",
+  "threshold": 0
+}

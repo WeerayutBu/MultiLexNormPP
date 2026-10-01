@@ -216,3 +216,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Generated dataset exports
+/datasets/
+
+# Exclude local data, checkpoints, and docs for now
+/data/
+/checkpoints/
+/docs/
+
+# Keep the environment template available
+!.env.example

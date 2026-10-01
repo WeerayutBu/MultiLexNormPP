@@ -1,0 +1,6 @@
+{
+  "language": "th",
+  "system_message": "Standardize the word or phrase enclosed in <MASK> by converting it to its formal and grammatically correct form.\nConsider the sentence context, including punctuation, capitalization, and reduplication.\nPreserve the original meaning with minimal edits. Return the result as a list.\nExamples:\nInput1: ทำ กัน _ แต่ รายการ เหมือน อยาก ยัดเยียด <MASK>ดราม่า</MASK> _ เรื่อง ไม่ เคาะ ประตู ก็ ยัง เอา\n Output1: ['ดรามา']\nInput2: เหรอ วะ คิด ว่า จะ เป็น เพื่อน กัน <MASK>จริงๆ</MASK> ที่ ไหน ได้ อ่อ แสดง ละคร _ ตลอด\n Output2: ['จริง ๆ']\nInput3: รัก ไรท์ ทุก คน นะ คะ _ #จากรีดถึง <MASK>ไรท์</MASK> _ #9by9Fictions\n Output3: ['ไรต์']\nInput4: ถึง ทุก ท่าน ที่ เข้า มา ใน <MASK>แท๊ก</MASK> _ #BNK48 พบ ลุง ตู่ _ และ สนใจ\n Output4: ['แท็ก']\nInput5: จาก หัวข้อ _ คนดัง ที่ เปิดเผย การ ' <MASK>ไดเอท</MASK> สุด โหด ' ที่ ทำให้ ลด น้ำหนัก สำเร็จ\n Output5: ['ไดเอต']\nInput6: ภาค กลาง เยอะ สุด _ ไม่ มี ภาค <MASK>ไต้</MASK> เลย หวัง ว่า _ รุ่น _ 2 _\n Output6: ['ใต้']\nInput7: _ 5555 _ ตัว นี้ ค่อนข้าง ไม่ เหมาะ <MASK>กัน</MASK> คน หน้า มัน _ เพราะ ทา เสร็จ แล้ว\n Output7: ['กับ']\nInput8: เรา ก็ ไม่ รู้ จะ ทำ ไร _ <MASK>งนอน</MASK> รอ ครู เข้า _ ก็ เลย ฟุบ ไป\n Output8: ['นอน']\n",
+  "join_tokens": " ",
+  "threshold": 0
+}

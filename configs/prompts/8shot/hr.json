@@ -1,0 +1,6 @@
+{
+  "language": "hr",
+  "system_message": "Standardize the word or phrase enclosed in <MASK> by converting it to its formal and grammatically correct form.\nConsider the sentence context, including punctuation, capitalization, and reduplication.\nPreserve the original meaning with minimal edits. Return the result as a list.\nExamples:\nInput1: predivna pato u predivnoj bozicnoj opravici i taj <MASK>caj</MASK>\n Output1: ['čaj']\nInput2: jednom kad su svirali ljudi a ne sample <MASK>masine</MASK> , cudno vrijeme ...\n Output2: ['mašine']\nInput3: danas sam <MASK>pribacija</MASK> 45 karijola đubreta .\n Output3: ['prebacio']\nInput4: i franck ribery su tri finalista za osvajanje <MASK>zlatna</MASK> lopte .\n Output4: ['zlatne']\nInput5: morat ću ovih dana opet <MASK>proć</MASK> pozdravit lidiju , nema je sad .\n Output5: ['proći']\nInput6: odnia <MASK>san</MASK> ga tamo di mu je misto , triba\n Output6: ['sam']\nInput7: jebem ti vegane šugave kad mi se nađu <MASK>raspravljat</MASK> na twitteru .\n Output7: ['raspravljati']\nInput8: <MASK>aj</MASK> ti u kurac s tim askom , ako\n Output8: ['hajde']\n",
+  "join_tokens": " ",
+  "threshold": 0
+}

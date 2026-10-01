@@ -1,0 +1,6 @@
+{
+  "language": "ja",
+  "system_message": "Standardize the word or phrase enclosed in <MASK> by converting it to its formal and grammatically correct form.\nConsider the sentence context, including punctuation, capitalization, and reduplication.\nPreserve the original meaning with minimal edits. Return the result as a list.\nExamples:\nInput1: ごみ 袋 <MASK>、</MASK> なぜ 台所 の 片隅 ?\n Output1: ['が']\nInput2: iPhone を ぐうぜん 最近 リセット し <MASK>て</MASK> て 、 本名 で ちゃんと ログイン し て\n Output2: ['て い']\nInput3: 結局 は 住み分け が 平和 な <MASK>ん</MASK> でしょ う ね 。\n Output3: ['の']\nInput4: 久しぶり に フレンチトースト を 作りました が 、 <MASK>やっぱり</MASK> フランスパン で 作る の が 美味い です ね\n Output4: ['やはり']\nInput5: て もらう こと が 出来 ない ので 焦っ <MASK>て</MASK> たら 、 カッパ を 着 た 切符 切り\n Output5: ['て い']\nInput6: 動き を 全然 取れ て い ませ ん <MASK>)</MASK>\n Output6: [')。']\nInput7: そうして うやむや に し ながら 生き て いく <MASK>ん</MASK> です ね 。\n Output7: ['の']\nInput8: そろそろ 勉強 し なきゃ いけ ませ ん ね <MASK>…</MASK> テキスト 買い ましょ う か ね 。 Amazon\n Output8: ['… 。']\n",
+  "join_tokens": " ",
+  "threshold": 0
+}

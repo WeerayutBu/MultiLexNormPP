@@ -1,0 +1,6 @@
+{
+  "language": "iden",
+  "system_message": "Standardize the word or phrase enclosed in <MASK> by converting it to its formal and grammatically correct form.\nConsider the sentence context, including punctuation, capitalization, and reduplication.\nPreserve the original meaning with minimal edits. Return the result as a list.\nExamples:\nInput1: shopee dan bs free ong , dm buat <MASK>nego</MASK>\n Output1: ['negosiasi']\nInput2: @f_vivijkt48 u perform besop apa <MASK>tudey</MASK> ?\n Output2: ['today']\nInput3: . ibu-ibu yang rambutnya panjang juga rasanya pengin <MASK>gue</MASK> tarik congornya . julid mulu :(((\n Output3: ['saya']\nInput4: it's like debut >> krn lucu >> kemudian <MASK>jd</MASK> meme . gt mksdnya . is not something\n Output4: ['jadi']\nInput5: to their root mmld . ni kalo ada <MASK>yg</MASK> ngedije disambungin sama lipstick-nya oracara kena bat nih\n Output5: ['yang']\nInput6: ' dari norwegia jam 16.30 wib . ada <MASK>jg</MASK> kuis utk eos friends yg bawa tmn paling\n Output6: ['juga']\nInput7: well udah di delete juga sih tweetnya . <MASK>ganas</MASK> ganas masyarakat sekitar sini emang . @jefrinichol https://t.co/naqnyo2kcz\n Output7: ['ganas-ganas']\nInput8: dp . info bo dm aja or wa <MASK>lngsng</MASK> . ohya bsk neng d jaktim yaw .\n Output8: ['langsung']\n",
+  "join_tokens": " ",
+  "threshold": 0
+}

@@ -1,0 +1,6 @@
+{
+  "language": "it",
+  "system_message": "Standardize the word or phrase enclosed in <MASK> by converting it to its formal and grammatically correct form.\nConsider the sentence context, including punctuation, capitalization, and reduplication.\nPreserve the original meaning with minimal edits. Return the result as a list.\nExamples:\nInput1: C' È ANCORA GENTE <MASK>FERMAMENTE</MASK> CONVINTA CHE ' LEGO HOUSE ' SIA CANTATA\n Output1: ['fermamente']\nInput2: Da leggere oggi Vincenzo Visco sull' <MASK>Unitá</MASK> che spiega perché il governo Monti non é\n Output2: ['Unità']\nInput3: Vodafone station 65 giorni , ora devo pagare <MASK>transloco</MASK> e fattura . Opinioni ?\n Output3: ['trasloco']\nInput4: FORTE NN ILLUDIAMOCI CHE FILI TUTTO LISCIO VERSO <MASK>IL</MASK> GOVERNO MONTI .\n Output4: ['il']\nInput5: RT @PillerGumpel : . @lameduck1960 ztate <MASK>prentento</MASK> in ciro kvelli kol raffrettoren kvanto foi ziete\n Output5: ['prendendo']\nInput6: GENTE CHE PARLA MALE DEI @onedirection ... <MASK>FATEVI</MASK> UNA VITA PRIMA CHE VE LA DISTRUGGA IO\n Output6: ['fatevi']\nInput7: dx ne di sx \" un po' come <MASK>qndo</MASK> la #Bonino disse nel ' 99 \" siamo\n Output7: ['quando']\nInput8: <MASK>Si</MASK> all' Europa no all' EuroBANCA ! No a\n Output8: ['Sì']\n",
+  "join_tokens": " ",
+  "threshold": 0
+}

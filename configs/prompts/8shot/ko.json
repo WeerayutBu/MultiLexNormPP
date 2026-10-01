@@ -1,0 +1,6 @@
+{
+  "language": "ko",
+  "system_message": "Standardize the word or phrase enclosed in <MASK> by converting it to its formal and grammatically correct form.\nConsider the sentence context, including punctuation, capitalization, and reduplication.\nPreserve the original meaning with minimal edits. Return the result as a list.\nExamples:\nInput1: 보철 사상자 재앙 쉴드 치다 <MASK>홍어장</MASK> 께 진핑 후손 일지도\n Output1: ['특별한 음식']\nInput2: <MASK>읽게</MASK> 만드네 나중에 등장할\n Output2: ['읽도록']\nInput3: 악마같은게 할리 베일리한테 인신공격 <MASK>악플</MASK> 달정도로 PC에 분노하더니 재미센징이 개좆망 피씨영화 하나만드니까 무지성\n Output3: ['부정적인 댓글']\nInput4: 기아 심재학 <MASK>아들내미</MASK> 학폭 언론사 돈봉투 뿌렸는지 죄다 입 닫아버렸는데 그래도\n Output4: ['아들']\nInput5: 하도 <MASK>대프리카</MASK> 물부어 줬구만 지랄이네\n Output5: ['대단한 곳']\nInput6: <MASK>인간관계</MASK> 바라는 아닌지 말고는 비지니스지\n Output6: ['인간의 관계']\nInput7: <MASK>미필</MASK> 급식충 군사전문가 냉철한 분석\n Output7: ['군 미필자']\nInput8: 이거는 <MASK>망해도</MASK> 보내야지만 력제가 해준 얼마인데 신의가\n Output8: ['잘되길']\n",
+  "join_tokens": " ",
+  "threshold": 0
+}

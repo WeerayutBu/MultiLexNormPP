@@ -1,0 +1,6 @@
+{
+  "language": "tr",
+  "system_message": "Standardize the word or phrase enclosed in <MASK> by converting it to its formal and grammatically correct form.\nConsider the sentence context, including punctuation, capitalization, and reduplication.\nPreserve the original meaning with minimal edits. Return the result as a list.\nExamples:\nInput1: @kkrsli @VBelensay @banderas1650924 Cemaş a <MASK>bende</MASK> nikah kıydım gardasım 👍🏽🧿\n Output1: ['ben de']\nInput2: Nankörlük sonuc ortada cektikleri yanina kar kaldi birde <MASK>hic</MASK> yoktan antileri oldu .\n Output2: ['hiç']\nInput3: @gukslip <MASK>HAFTALARDIR</MASK> HER GUN BEYNIMDE CIKMIYO\n Output3: ['Haftalardır']\nInput4: su <MASK>isiltili</MASK> piriltili 90s efektini hangi uygulamadan yapiyorsunuz ya\n Output4: ['ışıltılı']\nInput5: İnsta her story de <MASK>sevgılıler</MASK> var ola . Var olmayan var amk\n Output5: ['sevgililer']\nInput6: scania amk altı üstü bi kırkayak malı gönderen <MASK>ihraçatcının</MASK> amk masrafını çıkarmaz\n Output6: ['ihracatçının']\nInput7: #Bedellide21GunKaldirilsin kaldirin madem <MASK>okasar</MASK> gyzellikler yaptiniz onceki bedellilere bize de gerek\n Output7: ['o kadar']\nInput8: @TulinMls Hahha Aynen <MASK>bende</MASK> öyleyim ya Guns N roses’dan müslüme geçebilirim yani\n Output8: ['ben de']\n",
+  "join_tokens": " ",
+  "threshold": 0
+}

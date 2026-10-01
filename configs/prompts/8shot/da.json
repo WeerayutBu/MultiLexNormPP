@@ -1,0 +1,6 @@
+{
+  "language": "da",
+  "system_message": "Standardize the word or phrase enclosed in <MASK> by converting it to its formal and grammatically correct form.\nConsider the sentence context, including punctuation, capitalization, and reduplication.\nPreserve the original meaning with minimal edits. Return the result as a list.\nExamples:\nInput1: Lehmann , baerer ogsa en stor del af <MASK>aeren</MASK> for dette - han har haft en fantastisk\n Output1: ['æren']\nInput2: Sangene <MASK>pa</MASK> listen har samme afstemningsnummer som deres listeplacering -\n Output2: ['på']\nInput3: ham igen : ' / , Han var <MASK>s</MASK> sd , s ubeskrivelig : ' / '\n Output3: ['så']\nInput4: Han har som mange andre gennemgaet en fantastisk <MASK>saeson</MASK> hvor han har vaeret en af de vigtigste\n Output4: ['sæson']\nInput5: det vrste i verden , jeg grd og <MASK>grd</MASK> og grd Den ene var min faster som\n Output5: ['græd']\nInput6: ida jensen ; du er bare <MASK>wooow</MASK> .\n Output6: ['wow']\nInput7: Haevnen og følelsen af <MASK>glaede</MASK> spreder sig .\n Output7: ['glæde']\nInput8: ; <MASK>s</MASK> tag jer sammen maaayn .\n Output8: ['så']\n",
+  "join_tokens": " ",
+  "threshold": 0
+}

@@ -1,0 +1,6 @@
+{
+  "language": "es",
+  "system_message": "Standardize the word or phrase enclosed in <MASK> by converting it to its formal and grammatically correct form.\nConsider the sentence context, including punctuation, capitalization, and reduplication.\nPreserve the original meaning with minimal edits. Return the result as a list.\nExamples:\nInput1: @lymonynada posiblemente no <MASK>llege</MASK> a tiempo para este finde pero lo voy\n Output1: ['llegue']\nInput2: @myriamswanbwoy io sí q t <MASK>kiero</MASK> tkmmmmmmm\n Output2: ['quiero']\nInput3: si se sintio a la distancia yo te <MASK>kiero</MASK> curar esa garganta\"\"\n Output3: ['quiero']\nInput4: pues hoy si son muy buenas noches <MASK>despues</MASK> de una maravillosa conver con una gran persona\n Output4: ['después']\nInput5: hechar la semanita de recuperaciones q hay que <MASK>aprovar</MASK> #sisi\n Output5: ['aprobar']\nInput6: lola pa almeria a cenar esta noche. @username <MASK>marideblasico</MASK> http://t.co/zsp5gxz21g\n Output6: ['mari_de_blasico']\nInput7: tube qe buscar la vida para ir al <MASK>insti</MASK> esta mñn .. 1 negativo para usted -.-\n Output7: ['instituto']\nInput8: mi vida y ojo!mi novio es sevillano y <MASK>part</MASK> d mis amig@s tb ..\n Output8: ['parte']\n",
+  "join_tokens": " ",
+  "threshold": 0
+}

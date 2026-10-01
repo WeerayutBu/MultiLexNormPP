@@ -1,0 +1,6 @@
+{
+  "language": "en",
+  "system_message": "Standardize the word or phrase enclosed in <MASK> by converting it to its formal and grammatically correct form.\nConsider the sentence context, including punctuation, capitalization, and reduplication.\nPreserve the original meaning with minimal edits. Return the result as a list.\nExamples:\nInput1: <MASK>im</MASK> going shopping with my mum tomorrow ee\n Output1: [\"i'm\"]\nInput2: hw cum ur daughters r so tall ? <MASK>whatz</MASK> the secret behind their enormous growth ? \"\n Output2: ['what is']\nInput3: #7 : cavalier no added sugar <MASK>choco</MASK> hazelnut spread 200g http://t.co/obtcogdao4 cavalier no added sugar\n Output3: ['chocolate']\nInput4: row of croke park ' im not crying <MASK>im</MASK> sweating to my eyes omg hgdsfs\n Output4: [\"i'm\"]\nInput5: rift between civilians & army for 1 reason <MASK>thats</MASK> pak forces took revenge of their plot in\n Output5: [\"that's\"]\nInput6: rt @imniallsmichael : rt if <MASK>ur</MASK> a niall girl dont stop voting for him\n Output6: ['your']\nInput7: remember the last time niall performed at home <MASK>n</MASK> his friends just http://t.co/bf60ouiawk\n Output7: ['and']\nInput8: rt @tbhfuckoffpls : when <MASK>u</MASK> see bae tweeting someone else http://t.co/kh6csiwv0z\n Output8: ['you']\n",
+  "join_tokens": " ",
+  "threshold": 0
+}

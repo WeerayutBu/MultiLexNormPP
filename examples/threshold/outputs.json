@@ -1,0 +1,44 @@
+{
+  "original": [
+    [
+      "i",
+      "luv",
+      "u",
+      "!"
+    ],
+    [
+      "This",
+      "is",
+      "gr8",
+      "."
+    ]
+  ],
+  "norm": [
+    [
+      "i",
+      "love",
+      "you",
+      "!"
+    ],
+    [
+      "This",
+      "is",
+      "great",
+      "."
+    ]
+  ],
+  "predictions": [
+    [
+      "i",
+      "love",
+      "u",
+      "!"
+    ],
+    [
+      "This",
+      "is",
+      "great",
+      "."
+    ]
+  ]
+}

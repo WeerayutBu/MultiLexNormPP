@@ -1,0 +1,6 @@
+{
+  "language": "sr",
+  "system_message": "Standardize the word or phrase enclosed in <MASK> by converting it to its formal and grammatically correct form.\nConsider the sentence context, including punctuation, capitalization, and reduplication.\nPreserve the original meaning with minimal edits. Return the result as a list.\nExamples:\nInput1: sto cu uskoro morati da ustanem jer obaveze <MASK>cekaju</MASK> .\n Output1: ['čekaju']\nInput2: nikada mi nece biti jasno , <MASK>zasto</MASK> cim otvorim oci automatski iskacem iz kreveta i\n Output2: ['zašto']\nInput3: sto se tripujete kako neko moze cecu da <MASK>slusa</MASK> , a ne nego ste uz baha lomili\n Output3: ['sluša']\nInput4: svako jutro sef ulazi u <MASK>kanc</MASK> tako sto zakuca na vrata sve snage i\n Output4: ['kancelariju']\nInput5: gledam na <MASK>jutubu</MASK> kako se devojke tuku\n Output5: ['youtubeu']\nInput6: posvađaju mi se <MASK>lićnosti</MASK> usred pisanja tvita pa svako svoju priču priča\n Output6: ['ličnosti']\nInput7: u ljubav razocarale , placu zbog decka , <MASK>pisu</MASK> neke glupe statuse .\n Output7: ['pišu']\nInput8: sve komšije \" jeli , gdes ti pošo <MASK>vako</MASK> rano ? \" i biće smešno samo meni\n Output8: ['ovako']\n",
+  "join_tokens": " ",
+  "threshold": 0
+}

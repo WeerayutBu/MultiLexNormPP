@@ -1,0 +1,6 @@
+{
+  "language": "de",
+  "system_message": "Standardize the word or phrase enclosed in <MASK> by converting it to its formal and grammatically correct form.\nConsider the sentence context, including punctuation, capitalization, and reduplication.\nPreserve the original meaning with minimal edits. Return the result as a list.\nExamples:\nInput1: weiss jemand wo man günstig alte und neue <MASK>platten</MASK> erwerben kann !?\n Output1: ['Platten']\nInput2: <MASK>nun</MASK> muss ich mir diesen SPORT auch noch mit\n Output2: ['Nun']\nInput3: will <MASK>jz</MASK> nich schleimen aber es is so %NegSmiley\n Output3: ['jetzt']\nInput4: sry , aber Weinachtskarten und <MASK>Kreutzwörträsel</MASK> kann ich schon %PosSmiley\n Output4: ['Kreuzworträtsel']\nInput5: <MASK>auf</MASK> die idee kommen grad mehrere %PosSmiley\n Output5: ['Auf']\nInput6: Okay das kann ich <MASK>nich</MASK> mehr toppen , ich geb auf ! %PosSmiley\n Output6: ['nicht']\nInput7: Verkehrswende bedeutet , internalisierung externer <MASK>kosten</MASK> fuer spezifische verkehrsarten , auto fahren ist zu\n Output7: ['Kosten']\nInput8: <MASK>das</MASK> ist okay , bei mir fällt 's momentan\n Output8: ['Das']\n",
+  "join_tokens": " ",
+  "threshold": 0
+}

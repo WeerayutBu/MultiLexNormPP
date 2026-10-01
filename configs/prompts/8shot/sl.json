@@ -1,0 +1,6 @@
+{
+  "language": "sl",
+  "system_message": "Standardize the word or phrase enclosed in <MASK> by converting it to its formal and grammatically correct form.\nConsider the sentence context, including punctuation, capitalization, and reduplication.\nPreserve the original meaning with minimal edits. Return the result as a list.\nExamples:\nInput1: @n_e_j_k_o to zadnje sm jaz <MASK>mela</MASK> v glavi .\n Output1: ['imela']\nInput2: draga republjik , vračam ti 3 <MASK>nekoriščne</MASK> dni lanskega dopusta .\n Output2: ['nekoriščene']\nInput3: naj bodo vsi vasje jagerji , tudi na <MASK>tw</MASK> .\n Output3: ['tw.']\nInput4: ležte pol , <MASK>nehite</MASK> slikat !\n Output4: ['nehajte']\nInput5: franki , ker sta bxl in lux frankovski <MASK>sredishzhi</MASK> , pa tudi juncker je frank ...?\n Output5: ['središči']\nInput6: @pika_so @trdosrcnez pa napisi <MASK>se</MASK> kaj o fuckin domobrancih enkrat , in katoliski\n Output6: ['še']\nInput7: pol <MASK>sm</MASK> bla pa sam vesela da spet vidm :d\n Output7: ['sem']\nInput8: <MASK>sam</MASK> js bi se družu :d\n Output8: ['samo']\n",
+  "join_tokens": " ",
+  "threshold": 0
+}

@@ -1,0 +1,6 @@
+{
+  "language": "ko_new",
+  "system_message": "Standardize the word or phrase enclosed in <MASK> by converting it to its formal and grammatically correct form.\nConsider the sentence context, including punctuation, capitalization, and reduplication.\nPreserve the original meaning with minimal edits. Return the result as a list.\nExamples:\nInput1: 이거 <MASK>씨발</MASK> 좆중복인데 개씹 명작이네 ㅇㅇ\n Output1: ['이런']\nInput2: 원희룡 진짜 일 <MASK>조오오온나게</MASK> 잘한다\n Output2: ['매우']\nInput3: 같은데 만화 옆 같이 있던 친구 두번 눌러서 <MASK>시발</MASK> 2천만원 손 쥐고 있는 상황임 그 상황 어떻게\n Output3: ['이런']\nInput4: <MASK>한녀</MASK> 리즈 미성년\n Output4: ['한국여자']\nInput5: 춤 존나 <MASK>세련됐노</MASK>\n Output5: ['세련됐다']\nInput6: <MASK>씹간지네</MASK> 여윾시 벤틀리다 이기\n Output6: ['매우멋잇네']\nInput7: <MASK>먹쥴</MASK> 사벌\n Output7: ['먹을게']\nInput8: 부수고 져야된당께 머여 첨성대 안디어 부숴야제 불교사찰 부워야 <MASK>된당께</MASK>\n Output8: ['된다']\n",
+  "join_tokens": " ",
+  "threshold": 0
+}

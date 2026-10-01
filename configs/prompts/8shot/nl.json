@@ -1,0 +1,6 @@
+{
+  "language": "nl",
+  "system_message": "Standardize the word or phrase enclosed in <MASK> by converting it to its formal and grammatically correct form.\nConsider the sentence context, including punctuation, capitalization, and reduplication.\nPreserve the original meaning with minimal edits. Return the result as a list.\nExamples:\nInput1: Zenoke :) kzal al wel verder studere :o <MASK>ng</MASK> anderhalf jaar na dit :)\n Output1: ['nog']\nInput2: <MASK>we</MASK> vindn ze nt meer\n Output2: ['We']\nInput3: Kom geniet n Bar Lunch hierdie <MASK>Vrydag</MASK> by die Castle Deck . Die Toyota Vrystaat\n Output3: ['vrijdag']\nInput4: Okido . Duur , maar <MASK>okido</MASK> .. ik hoor t wel ..\n Output4: ['oké']\nInput5: Adriaanse coacht vanavond <MASK>z'n</MASK> 500ste Eredivisie-wedstrijd . Jammer voor 'm dat-ie gaat\n Output5: ['zijn']\nInput6: euhm te gevoelig voor ziektes enzuu , aleja <MASK>kword</MASK> te snel ziek :)\n Output6: ['ik word']\nInput7: @Forced1988 <MASK>aaight</MASK> niice man hoezee tog nog vakantiee !! =p\n Output7: ['Aaight']\nInput8: als <MASK>ge</MASK> goeste ebt moete nog maar enen komn drinkn\n Output8: ['je']\n",
+  "join_tokens": " ",
+  "threshold": 0
+}
