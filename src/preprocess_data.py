@@ -1,7 +1,8 @@
 """Export aligned multilingual tokens to separate detection and normalization datasets.
 
 Existing language/split output files are overwritten. Source splits are preserved;
-validation becomes dev, and missing per-language validation sets are not invented.
+validation becomes dev. Detection languages without validation use the first 5%
+of training sentences as dev; normalization training data remains complete.
 """
 
 import argparse
@@ -13,6 +14,26 @@ from datasets import load_dataset
 
 DEFAULT_DATASET = "weerayut/multilexnorm2026-full-private"
 DEFAULT_OUTPUT = Path(__file__).resolve().parents[1] / "datasets"
+
+
+def split_detection_dev(output_dir, fraction=0.05):
+    """Hold out the first 5% of detection sentences only when dev is absent.
+
+    Existing nonempty dev files are retained. Normalization files are unchanged.
+    """
+    splits = {}
+    for train in sorted((Path(output_dir) / "detection").glob("*/conll_base/train.conll")):
+        dev = train.with_name("dev.conll")
+        if dev.exists() and dev.read_text(encoding="utf-8").strip():
+            continue
+        sentences = train.read_text(encoding="utf-8").strip().split("\n\n")
+        if not train.read_text(encoding="utf-8").strip() or len(sentences) < 2:
+            raise ValueError(f"{train}: need at least two sentences for a dev split")
+        size = max(1, int(len(sentences) * fraction))
+        dev.write_text("\n\n".join(sentences[:size]) + "\n\n", encoding="utf-8")
+        train.write_text("\n\n".join(sentences[size:]) + "\n\n", encoding="utf-8")
+        splits[train.parent.parent.name] = size
+    return splits
 
 
 def preprocess_data(ds, output_dir=DEFAULT_OUTPUT):
@@ -68,8 +89,13 @@ def preprocess_data(ds, output_dir=DEFAULT_OUTPUT):
                 normalization_file.write("\n")
                 counts[(lang, output_split, "sentences")] += 1
 
+    held_out = split_detection_dev(output_dir)
+    for lang, size in held_out.items():
+        print(f"Detection {lang}: held out first {size} training sentences for dev (5%).")
+
     print(f"Exported to {output_dir.resolve()}")
     print(f"Trimmed surrounding whitespace in {trimmed_fields} fields; ds was not modified.")
+    print("Source export counts (before detection holdout):")
     print(f"{'Language':<10} {'Split':<6} {'Sentences':>10} {'Tokens':>10} {'Changed':>10}")
     for lang, split in sorted(files):
         print(f"{lang:<10} {split:<6} {counts[lang, split, 'sentences']:>10,} "

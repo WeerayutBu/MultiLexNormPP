@@ -224,6 +224,7 @@ __marimo__/
 /data/
 /checkpoints/
 /docs/
+/predictions/
 
 # Keep the environment template available
 !.env.example

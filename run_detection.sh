@@ -5,9 +5,8 @@ set -euo pipefail
 cd -- "$(dirname -- "${BASH_SOURCE[0]}")"
 cd machamp
 
-languages=(en th id ja ko vi)
-# languages=(de hr iden nl sl sr)
-# da, es, it, tr, trde need dev splits and dataset configs first.
+languages=(da de en es hr id iden it ja ko nl sl sr th tr trde vi)
+# Missing detection dev splits are created automatically during preprocessing.
 
 for lang in "${languages[@]}"; do
     .venv/bin/python3 train.py \

@@ -28,8 +28,8 @@ for folder in sorted((root / "datasets/detection").iterdir()):
         continue
     config = {
         f"detection_{folder.name}": {
-            "train_data_path": str(data / "train.conll"),
-            "dev_data_path": str(data / "dev.conll"),
+            "train_data_path": str(Path("..") / data.relative_to(root) / "train.conll"),
+            "dev_data_path": str(Path("..") / data.relative_to(root) / "dev.conll"),
             "word_idx": 0,
             "tasks": {"normalization_detection": {"task_type": "seq", "column_idx": 1}},
         }

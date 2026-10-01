@@ -10,7 +10,7 @@ uv run hf auth login
 uv run python -m src.preprocess_data
 ```
 
-Requires private dataset access. Notebook: [data.ipynb](data.ipynb).
+Missing detection dev splits use the first 5% of training sentences. Requires private dataset access. Notebook: [data.ipynb](data.ipynb).
 
 ## 2. Prepare detection models
 
