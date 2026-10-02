@@ -103,6 +103,8 @@ class NormalizationPipeline:
             if [row['token'] for row in detected] != tokens:
                 raise ValueError("Detection tokens differ from input")
             normalized, routes, pending = tokens.copy(), ["unchanged"] * len(tokens), []
+            # 1. Use MFR for low-entropy dictionary entries; queue unresolved B-NORM tokens.
+            # Other tokens retain their original text. MFR also applies to O labels.
             for index, (token, row) in enumerate(zip(tokens, detected)):
                 if row["label"] not in {"O", "B-NORM"}:
                     raise ValueError(f"Unexpected detection label: {row['label']}")
@@ -111,20 +113,24 @@ class NormalizationPipeline:
                     normalized[index], routes[index] = entry[0], "mfr"
                 elif row["label"] == "B-NORM":
                     pending.append(index)
+            # 2. Ask the LLM to normalize only the queued token indices.
             if pending:
                 if self.llm is None:
                     raise ValueError(f"LLM backend required for token indices {pending}")
                 replacements = self.llm(tokens.copy(), pending.copy(), self.language)
+                # 3. Require exactly one replacement for each requested index.
                 if not isinstance(replacements, dict):
                     raise ValueError("LLM must return an index-to-string dictionary")
                 replacements = {str(key): value for key, value in replacements.items()}
                 if set(replacements) != {str(index) for index in pending}:
                     raise ValueError("LLM response must contain exactly the requested indices")
+                # 4. Validate replacement text and record the LLM route.
                 for index in pending:
                     value = replacements[str(index)]
                     if not isinstance(value, str) or any(c in value for c in "\t\r\n"):
                         raise ValueError("LLM replacements must be strings without tabs or line breaks")
                     normalized[index], routes[index] = value, "llm"
+            # 5. Collect aligned inputs, outputs, detection labels, and routes.
             results.append({"original": tokens, "predictions": normalized,
                             "labels": [row["label"] for row in detected], "routes": routes})
         return results
